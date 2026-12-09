@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 # Interoperable Watershed Network Data Appliance
 
 The IWN data appliance is a collection of open source software components for managing the conversion of sensor data from plain text output to an implementation of the OGC Sensor Observation Service (SOS) specification.  The data appliance owner interacts with a web-based interface to supply attributes related to one or more sensors.  The system polls the sensor’s data periodically based on the period supplied by the user and convert the data values into a format acceptable to the SOS server and submit the data using the web services provided by the SOS server.  All of the components of the data appliance can either be installed separately as necessary or conveniently in one package using Docker containers.
